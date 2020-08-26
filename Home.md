@@ -1,5 +1,7 @@
 # A Resolução
 
+* OBS: Caso as imagens não estejam carregando, por favor, atualize a página. Obrigado! ;)
+
 ![Documentação via Swagger](https://drive.google.com/uc?export=view&id=11dtV4aS-QYDF_oTjbpYvrq9zRHEnPIxn)
 
 - Navegue pelos links para saber mais detalhes.
