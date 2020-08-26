@@ -8,7 +8,7 @@
 ![Metodos](https://drive.google.com/uc?export=view&id=1IgJhqY-pETdvCLWIqntnxzwXL8FMb-Jt)
 
 * [GET /medico](https://github.com/DiegoGalante/DesafioTDSA/wiki/GET--medico)
-* GET /medico/:id
+* [GET /medico/:id](https://github.com/DiegoGalante/DesafioTDSA/wiki/GET--medico-:id)
 * GET /medico/:especialidade
 
 * POST /medico
