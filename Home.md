@@ -15,7 +15,7 @@
 
 * PUT /medico
 
-* DELETE /medico
+* [DELETE /medico](https://github.com/DiegoGalante/DesafioTDSA/wiki/DELETE--medico)
 
 ## Schemas
 ![Schemas](https://drive.google.com/uc?export=view&id=17NpZmnbuGTTjx4bKLdhQ3xUi_FWPhOdj)
