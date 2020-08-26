@@ -21,4 +21,4 @@
 ![Schemas](https://drive.google.com/uc?export=view&id=17NpZmnbuGTTjx4bKLdhQ3xUi_FWPhOdj)
 
 * [CadastrarMedicoViewModel](https://github.com/DiegoGalante/DesafioTDSA/wiki/CadastrarMedicoViewModel)
-* AtualizarMedicoViewModel
+* [AtualizarMedicoViewModel](https://github.com/DiegoGalante/DesafioTDSA/wiki/AtualizarMedicoViewModel)
