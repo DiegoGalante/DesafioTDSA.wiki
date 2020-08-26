@@ -11,7 +11,7 @@
 * [GET /medico/:id](https://github.com/DiegoGalante/DesafioTDSA/wiki/GET--medico-:id)
 * [GET /medico/:especialidade](https://github.com/DiegoGalante/DesafioTDSA/wiki/GET--medico-:especialidade)
 
-* POST /medico
+* [POST /medico](https://github.com/DiegoGalante/DesafioTDSA/wiki/POST--medico)
 
 * PUT /medico
 
