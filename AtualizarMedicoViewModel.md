@@ -83,4 +83,3 @@ public void MetodoExemplo(Medico medico)
    ...
 }
 ```
-* Para saber mais do Notificador veja nesta página.
