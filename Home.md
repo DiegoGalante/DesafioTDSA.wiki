@@ -9,7 +9,7 @@
 
 * [GET /medico](https://github.com/DiegoGalante/DesafioTDSA/wiki/GET--medico)
 * [GET /medico/:id](https://github.com/DiegoGalante/DesafioTDSA/wiki/GET--medico-:id)
-* GET /medico/:especialidade
+* [GET /medico/:especialidade](https://github.com/DiegoGalante/DesafioTDSA/wiki/GET--medico-:especialidade)
 
 * POST /medico
 
