@@ -13,7 +13,7 @@
 
 * [POST /medico](https://github.com/DiegoGalante/DesafioTDSA/wiki/POST--medico)
 
-* PUT /medico
+* [PUT /medico](https://github.com/DiegoGalante/DesafioTDSA/wiki/PUT--medico)
 
 * [DELETE /medico](https://github.com/DiegoGalante/DesafioTDSA/wiki/DELETE--medico)
 
